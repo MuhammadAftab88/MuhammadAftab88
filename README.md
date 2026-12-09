@@ -111,7 +111,7 @@ Currently focused on improving technical knowledge, building useful projects, ex
 Always open to learning, collaboration, sharing ideas, and connecting with technology enthusiasts.
 
 <p align="center">
-  <a href="https://github.com/MuhammadAftab88">
+  <a href="https://github.com/MuhammadAftab88 ">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github">
   </a>
   <a href="https://www.linkedin.com/">
